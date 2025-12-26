@@ -52,6 +52,8 @@ fn main() {
         virtues: vec![],
         skills: vec![],
         inventory: vec![],
+        level: 1,
+        score: 0,
     };
     println!("{:?}", character);
 }
